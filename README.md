@@ -4,6 +4,8 @@ Is a multitool (& last tool) created by myself for an online multiplayer virtual
 
 # Objective
 
+This multitool allowed players to do numerous of things. You first had to login to an existing account in order to use the rest of the tool as the functions can only work if that's the case. The next section didn't have much as development stopped, but the functions within it are still pretty cool. Near the end of Bin Weevils, yet another way to add yourself was found by my friend Jjs and myself. Bin Weevils used to handle buddy requests via packets sent to/from their SmartFoxServers.
+
 # Tool Sections
 
 - Login
@@ -14,6 +16,7 @@ Is a multitool (& last tool) created by myself for an online multiplayer virtual
 
 # Pros
 
+- Has discord presence
 - Can preview weevil defs
 - Has full preview mode
 - Its fun
