@@ -10,7 +10,7 @@ The next section allowed players to enter a WeevilDef (what creates the weevil o
 
 Next section allowed players to view their garden stats without having to actually be logged into the game. The games plant grown percentage checker etc was converted from AS to C# for this tool to be able to determine whether or not your plants were ready to be harvested. If so, there's a functionality in this section that goes through and harvests each plant for you, or uses the daily harvest all tool.
 
-This final section was really a simple quickly put together one. It was a basic WeevilInfo tool except being able to also view the weevil object due to there being a built-in SWF viewer in which was created to call a function to view the weevil from the WeevilDef (made by my friend Jjs) just like in the second section of the tool.
+This final section was really a simple quickly put together one. It was a basic WeevilInfo tool except being able to also view the weevil object due to there being a built-in SWF viewer in which was created to call a function to view the weevil from the WeevilDef (made by my friend Jjs) just like in the second section of the multitool.
 
 # Tool Sections
 
