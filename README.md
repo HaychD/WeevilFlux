@@ -2,6 +2,8 @@
 
 Is a multitool (& last tool) created by myself for an online multiplayer virtual world MMO game called BinWeevils, before it unfortunately shutdown in January of 2021.
 
+**DOES NOT WORK ON BWR (BIN WEEVILS REWRITTEN)**
+
 # Objective
 
 This multitool allowed players to do numerous of things. You first had to login to an existing account in order to use the rest of the tool as the functions can only work if that's the case. The next section didn't have much as development stopped, but the functions within it are still pretty cool. Near the end of Bin Weevils, yet another way to add yourself was found by my friend Jjs and myself. Bin Weevils used to handle buddy requests via packets sent to/from their SmartFoxServers. Luckily enough, the functionality still existed in Bin Weevils' code. So what we had to do in order to get this to work, was to send the buddy request packet to yourself, and then accept it via Bin Weevils' WebSocket servers. Other things you could do in this section is collect daily xp/mulch mushroom rewards & that's it.
